@@ -1,6 +1,6 @@
 /* Independent static offline shell. Cross-origin weather API is never intercepted. */
-const CACHE='kairos-shell-greek-time-20261128';
-const SHELL=['./','./index.html','./hero-banner.svg','./styles.css','./app.js','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
+const CACHE='kairos-shell-centered-text-20261204';
+const SHELL=['./','./index.html','./hero-banner.svg','./styles.css?v=center-20261204','./app.js','./manifest.webmanifest','./icon.svg','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(SHELL)).then(()=>self.skipWaiting()));
 });
